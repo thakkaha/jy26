@@ -1,5 +1,16 @@
 [
   {
+    "file": "/photos/20261120_203349-edited.jpg",
+    "thumb": "/photos/20261120_203349-edited.thumb.webp",
+    "lat": 19.0901376,
+    "lng": 72.86382229999028,
+    "datetime": "2026-11-20T20:33:49.000",
+    "localDate": "2026-11-20",
+    "width": 4032,
+    "height": 3024,
+    "location": "Mumbai, MH"
+  },
+  {
     "file": "/photos/PXL_20261122_022752542.jpg",
     "thumb": "/photos/PXL_20261122_022752542.thumb.webp",
     "lat": 18.924702777777778,
@@ -649,22 +660,22 @@
     "location": "Ahmedabad, GJ"
   },
   {
-    "file": "/photos/20261206_121745.jpg",
-    "thumb": "/photos/20261206_121745.thumb.webp",
+    "file": "/photos/20261206_121745-edited.jpg",
+    "thumb": "/photos/20261206_121745-edited.thumb.webp",
     "lat": 26.832168,
     "lng": 75.778336,
-    "datetime": "56932032-0T18:00:00Z",
+    "datetime": "56932032-0T06:47:45Z",
     "localDate": "2026-12-06",
     "width": 3468,
     "height": 4624,
     "location": "Jaipur Municipal Corporation, RJ"
   },
   {
-    "file": "/photos/20261207_132148.jpg",
-    "thumb": "/photos/20261207_132148.thumb.webp",
+    "file": "/photos/20261207_132148-edited.jpg",
+    "thumb": "/photos/20261207_132148-edited.thumb.webp",
     "lat": 23.060668800000002,
     "lng": 72.5812224,
-    "datetime": "56934905-1T01:13:20Z",
+    "datetime": "56934905-1T07:51:48Z",
     "localDate": "2026-12-07",
     "width": 4624,
     "height": 3468,
