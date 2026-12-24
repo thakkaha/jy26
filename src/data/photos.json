@@ -660,6 +660,17 @@
     "location": "Palanpur, GJ"
   },
   {
+    "file": "/photos/20261207_132148-edited-edited.jpg",
+    "thumb": "/photos/20261207_132148-edited-edited.thumb.webp",
+    "lat": 23.060668800000002,
+    "lng": 72.5812224,
+    "datetime": "2026-12-07T07:51:48.000Z",
+    "localDate": "2026-12-07",
+    "width": 4624,
+    "height": 3468,
+    "location": "Navrangpura, GJ"
+  },
+  {
     "file": "/photos/20261207_164249.jpg",
     "thumb": "/photos/20261207_164249.thumb.webp",
     "lat": 23.1127508,
@@ -669,16 +680,5 @@
     "width": 4624,
     "height": 3468,
     "location": "Ahmedabad, GJ"
-  },
-  {
-    "file": "/photos/20261207_132148-edited.jpg",
-    "thumb": "/photos/20261207_132148-edited.thumb.webp",
-    "lat": 23.060668800000002,
-    "lng": 72.5812224,
-    "datetime": "56934905-1T07:51:48Z",
-    "localDate": "2026-12-07",
-    "width": 4624,
-    "height": 3468,
-    "location": "Navrangpura, GJ"
   }
 ]
