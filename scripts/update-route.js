@@ -21,7 +21,7 @@ async function fetchRoadRoute(waypoints, { retries = 3, timeoutMs = 300_000 } = 
   const apiKey = process.env.ORS_API_KEY;
   if (!apiKey) throw new Error('ORS_API_KEY environment variable is not set');
 
-  const url = 'https://api.heigit.org/openrouteservice/v2/directions/driving-car/geojson';
+  const url = 'https://api.openrouteservice.org/v2/directions/driving-car/geojson';
   const body = JSON.stringify({
     coordinates: waypoints.map(p => [p.lng, p.lat]),
     radiuses: waypoints.map(() => -1), // -1 = unlimited snapping radius
