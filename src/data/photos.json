@@ -627,6 +627,17 @@
     "location": "Jaipur Municipal Corporation, RJ"
   },
   {
+    "file": "/photos/20261206_121745-edited-edited.jpg",
+    "thumb": "/photos/20261206_121745-edited-edited.thumb.webp",
+    "lat": 26.832168,
+    "lng": 75.778336,
+    "datetime": "2026-12-06T06:47:45.000Z",
+    "localDate": "2026-12-06",
+    "width": 3468,
+    "height": 4624,
+    "location": "Jaipur Municipal Corporation, RJ"
+  },
+  {
     "file": "/photos/20261206_150628.jpg",
     "thumb": "/photos/20261206_150628.thumb.webp",
     "lat": 27.199823999722224,
@@ -658,17 +669,6 @@
     "width": 4624,
     "height": 3468,
     "location": "Ahmedabad, GJ"
-  },
-  {
-    "file": "/photos/20261206_121745-edited.jpg",
-    "thumb": "/photos/20261206_121745-edited.thumb.webp",
-    "lat": 26.832168,
-    "lng": 75.778336,
-    "datetime": "56932032-0T06:47:45Z",
-    "localDate": "2026-12-06",
-    "width": 3468,
-    "height": 4624,
-    "location": "Jaipur Municipal Corporation, RJ"
   },
   {
     "file": "/photos/20261207_132148-edited.jpg",
