@@ -10,8 +10,8 @@ export const TRIP_DISTANCE_KM   = 8000; // estimated total trip distance (for pr
 
 // Changes the description in the sidebar, has no effect on the actual route
 export const TRIP_LEGS = [
-  { icon: '✈️', label: 'Toronto → Mumbai' },
-  { icon: '🛣️', label: 'Mumbai 23 Nov. → Mumbai 8 Dec.', note: 'Historic JY 2026' }
+  //{ icon: '✈️', label: 'Toronto → Mumbai' },
+  { icon: '🛣️', label: 'Mumbai : 23 Nov. → Ahmedabad : 7 Dec.', note: 'Historic JY 2026' }
 ];
 
 // Map projection — options:
